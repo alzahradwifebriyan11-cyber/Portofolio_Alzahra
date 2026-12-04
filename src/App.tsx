@@ -39,7 +39,7 @@ export function App() {
     <MotionConfig reducedMotion="user">
       <ThemeProvider>
         <MouseProvider>
-          <BrowserRouter>
+          <BrowserRouter basename="/Portofolio_Alzahra">
             <PortfolioLayout>
               <AnimatedRoutes />
             </PortfolioLayout>

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      const path = window.location.pathname.replace("/Portofolio_Alzahra", "");
+      const search = window.location.search;
+      const hash = window.location.hash;
+      sessionStorage.setItem("redirect", path + search + hash);
+      window.location.replace("/Portofolio_Alzahra/");
+    </script>
+  </head>
+</html>
