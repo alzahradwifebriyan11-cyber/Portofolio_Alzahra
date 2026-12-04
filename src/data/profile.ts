@@ -96,8 +96,8 @@ export const profileData = {
     {
       id: 'github',
       label: 'GitHub',
-      href: 'https://github.com/alzahradwifebebriyan11-cyber',
-      display: 'github.com/alzahradwifebebriyan11-cyber',
+      href: 'https://github.com/alzahradwifebriyan11-cyber',
+      display: 'github.com/alzahradwifebriyan11-cyber',
     },
     {
       id: 'email',

@@ -162,7 +162,7 @@ export function ContactPage() {
                     GitHub
                   </p>
                   <p className="text-[11px] text-[var(--text-muted)]">
-                    alzahradwifebebriyan11-cyber
+                    alzahradwifebriyan11-cyber
                   </p>
                 </div>
               </div>
